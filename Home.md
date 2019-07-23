@@ -1,4 +1,5 @@
 Это главный бот, из него сейчас делаем ветки I'm startup и I'm specialist
+(ссылка на покрупнее для глазок https://drive.google.com/file/d/1fnoqwlVapulPJJnzGLuVyy4nDUD4rumF/view?usp=sharing)
 ![ST Bot_new](https://user-images.githubusercontent.com/17653212/61712916-a8f68900-ad57-11e9-95c8-8ff8c46721ee.png)
 
 Так должен выглядеть поиск по скилам и startup sector в ветках I'm startup и I'm specialist
